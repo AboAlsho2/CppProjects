@@ -1,0 +1,17 @@
+# build output
+build*/
+out/
+bin/
+*.exe
+*.obj
+*.o
+*.pdb
+
+# local secret - never commit the token
+token.txt
+
+# editor / OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
